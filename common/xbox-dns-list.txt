@@ -1,0 +1,81 @@
+# Xbox and Gaming Related Domains
+# These domains are commonly accessed by Xbox consoles
+
+# Xbox Live Services
+xbox.com
+xboxlive.com
+xboxservices.com
+xboxab.com
+xboxone.com
+xbox.co.uk
+xboxlive.cn
+xboxstudios.com
+
+# Microsoft Gaming
+microsoft.com
+live.com
+msn.com
+bing.com
+office.com
+skype.com
+outlook.com
+
+# Xbox CDN and Updates
+download.xbox.com
+assets.xbox.com
+images.xbox.com
+update.xbox.com
+dlassets.xbox.com
+
+# Gaming Services
+discord.com
+discord.gg
+discordapp.com
+discord.media
+twitch.tv
+ea.com
+epicgames.com
+steampowered.com
+battle.net
+ubisoft.com
+activision.com
+playstation.com
+
+# CDN Networks (for game downloads)
+akamai.net
+cloudflare.net
+fastly.net
+edgecast.net
+
+# Authentication Services
+login.live.com
+login.microsoftonline.com
+account.xbox.com
+account.microsoft.com
+
+# Social Features
+social.xbox.com
+profile.xbox.com
+privacy.microsoft.com
+
+# Game Stores
+store.xbox.com
+marketplace.xbox.com
+
+# Media Services
+netflix.com
+youtube.com
+hulu.com
+primevideo.com
+spotify.com
+
+# Azure Services (used by Xbox)
+azure.com
+azureedge.net
+windowsupdate.com
+
+# Additional Microsoft Services
+visualstudio.com
+github.com
+minecraft.net
+mojang.com
